@@ -8,7 +8,7 @@
   "theme_color": "#d95d2b",
   "icons": [
     {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='110' fill='%23d95d2b'/%3E%3Ccircle cx='256' cy='272' r='135' fill='none' stroke='%23faf7f2' stroke-width='28'/%3E%3Cpath d='M256 272V195M256 272l55 35M210 105h92' fill='none' stroke='%23faf7f2' stroke-width='28' stroke-linecap='round'/%3E%3C/svg%3E",
+      "src": "icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"
