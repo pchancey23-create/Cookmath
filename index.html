@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CookMath — Recipe Scaler & Multi-Timer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <h1>CookMath</h1>
+      <button id="wakeLockBtn" class="wake-btn" type="button">💡 Keep Screen Awake: Off</button>
+    </header>
+
+    <!-- Recipe Scaler -->
+    <section class="card">
+      <div class="row-between">
+        <h2>1. Paste Ingredients</h2>
+        <button id="sampleBtn" class="link-btn" type="button">Load Sample Recipe</button>
+      </div>
+      <textarea
+        id="recipeInput"
+        rows="6"
+        placeholder="Paste ingredients (one per line), e.g.:&#10;2 1/4 cups all-purpose flour&#10;3/4 cup brown sugar&#10;1/2 cup butter&#10;1 tsp salt"
+      ></textarea>
+
+      <div class="scale-controls">
+        <div class="row-between">
+          <label for="scaleSlider"><strong>Scale Factor: <span id="scaleLabel">1x</span></strong></label>
+          <label class="gram-toggle">
+            <input type="checkbox" id="gramsToggle" checked />
+            <span>Show Grams (g)</span>
+          </label>
+        </div>
+
+        <input type="range" id="scaleSlider" min="0.25" max="4" step="0.25" value="1" />
+
+        <div class="quick-scales">
+          <button class="chip-btn" data-scale="0.5" type="button">½x</button>
+          <button class="chip-btn selected" data-scale="1" type="button">1x</button>
+          <button class="chip-btn" data-scale="1.5" type="button">1.5x</button>
+          <button class="chip-btn" data-scale="2" type="button">2x</button>
+          <button class="chip-btn" data-scale="3" type="button">3x</button>
+        </div>
+      </div>
+
+      <h3 class="subhead">Scaled Ingredients</h3>
+      <ul id="scaledOutput" class="scaled-list">
+        <li class="muted">Paste ingredients above to scale them automatically.</li>
+      </ul>
+    </section>
+
+    <!-- Multi-Timer -->
+    <section class="card">
+      <h2>2. Kitchen Multi-Timer</h2>
+      <div class="timer-form">
+        <input type="text" id="timerLabel" placeholder="Timer name (e.g. Pasta)" />
+        <input type="number" id="timerMins" placeholder="Min" min="0" value="10" />
+        <input type="number" id="timerSecs" placeholder="Sec" min="0" max="59" value="0" />
+        <button id="addTimerBtn" class="primary-btn" type="button">Add</button>
+      </div>
+      <div id="timersList" class="timers-list">
+        <p class="muted">No active timers.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
